@@ -1832,9 +1832,9 @@ __metadata:
   linkType: hard
 
 "@fontsource-variable/tasa-orbiter@npm:^5.2.2":
-  version: 5.3.0
-  resolution: "@fontsource-variable/tasa-orbiter@npm:5.3.0"
-  checksum: 10c0/67509991fc8738d1bb0432c123be3d2c19089efb398d413e98f162f15f415c3517c7e3465f8aaf3e70639a2b6d28558c3f82663d1d2a3173ad16c7f49917dd5e
+  version: 5.3.1
+  resolution: "@fontsource-variable/tasa-orbiter@npm:5.3.1"
+  checksum: 10c0/7d3568843997662f1f5c5832715773de9c10b16a6ee70d5ddc698dc4cce793d2522b7aa16ed04367d0a9c60af37adae7fa451401c5978ae228a25c3f4ab15c40
   languageName: node
   linkType: hard
 
